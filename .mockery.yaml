@@ -1,12 +1,12 @@
 all: false
 template: testify
 formatter: goimports
-dir: "mocks/"
+dir: "internal/mocks/"
 pkgname: "mocks"
 filename: "mock_{{.InterfaceName | snakecase}}.go"
 structname: "{{.InterfaceName}}"
 
 packages:
-  github.com/uniqelus/tcpscan:
+  github.com/uniqelus/tcpscan/internal/tcpscan:
     config:
       all: true
