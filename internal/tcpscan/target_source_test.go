@@ -10,8 +10,8 @@ import (
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/require"
 
-	"github.com/uniqelus/tcpscan"
-	"github.com/uniqelus/tcpscan/mocks"
+	"github.com/uniqelus/tcpscan/internal/mocks"
+	"github.com/uniqelus/tcpscan/internal/tcpscan"
 )
 
 type lookupResult struct {

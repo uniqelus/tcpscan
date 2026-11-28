@@ -1,8 +1,13 @@
 version: '3'
 
 tasks:
+  build:
+    desc: Build the tcpscan CLI
+    cmds:
+      - go build -o bin/tcpscan ./cmd/tcpscan
+
   generate:
-    desc: Generate testify mocks for interfaces listed in .mockery.yml
+    desc: Generate testify mocks for interfaces listed in .mockery.yaml
     cmds:
       - mockery
 

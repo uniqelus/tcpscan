@@ -6,7 +6,7 @@ package mocks
 
 import (
 	mock "github.com/stretchr/testify/mock"
-	"github.com/uniqelus/tcpscan"
+	"github.com/uniqelus/tcpscan/internal/tcpscan"
 )
 
 // NewPortSet creates a new instance of PortSet. It also registers a testing interface on the mock and a cleanup function to assert the mocks expectations.
